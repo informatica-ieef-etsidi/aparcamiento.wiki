@@ -7,3 +7,4 @@ Se trata de desarrollar un programa informático incremental, de modo que el alu
 Como mínimo el alumno debe desarrollar la primera parte de cada una de las prácticas, dejando la parte marcada como Avanzado exclusivamente a los alumnos que van más adelantados.
 
 * [Práctica 1: Variables de tipo básico y sentencias condicionales](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-1:-Variables-de-tipo-b%C3%A1sico-y-sentencias-condicionales)
+* [Práctica 2: Bucles](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-2:-Bucles)
