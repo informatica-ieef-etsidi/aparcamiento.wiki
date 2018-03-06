@@ -12,4 +12,4 @@ Como mínimo el alumno debe desarrollar la primera parte de cada una de las prá
 * [Práctica 4: Vectores de estructuras](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-4:-Vectores-de-estructuras)
 * [Práctica 5: Funciones I](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-5:-Funciones-I)
 * [Práctica 6: Funciones II](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-6:-Funciones-II)
-* [Práctica 7: Ficheros]()
+* [Práctica 7: Ficheros](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-7:-Ficheros)
