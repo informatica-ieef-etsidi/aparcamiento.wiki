@@ -9,4 +9,5 @@ Como mínimo el alumno debe desarrollar la primera parte de cada una de las prá
 * [Práctica 1: Variables de tipo básico y sentencias condicionales](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-1:-Variables-de-tipo-b%C3%A1sico-y-sentencias-condicionales)
 * [Práctica 2: Bucles](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-2:-Bucles)
 * [Práctica 3: Cadenas y estructuras](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-3:-Cadenas-y-estructuras)
-* [Práctica 4: ]()
+* [Práctica 4: Vectores de estructuras](https://github.com/informatica-ieef-etsidi/aparcamiento/wiki/Pr%C3%A1ctica-4:-Vectores-de-estructuras)
+* [Práctica 5: ]()
